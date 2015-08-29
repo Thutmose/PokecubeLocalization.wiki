@@ -1,5 +1,5 @@
 =Welcome to the Pokemob Wiki by Thutmose
 ==List of Mobs
-[[pokemobList.creole|List of Pokemobs]]
+[[pokemobList|List of Pokemobs]]
 ==List of Blocks
 ==List of Items
