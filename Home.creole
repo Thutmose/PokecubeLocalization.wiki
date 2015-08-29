@@ -1,0 +1,6 @@
+=Welcome to the Pokecube wiki!
+[[Key Controls]]
+==List of Mobs
+[[pokemobList|List of Pokemobs]]
+==List of Blocks
+==List of Items
