@@ -1,5 +1,4 @@
-=Welcome to the Pokecube wiki!
-[[Key Controls]]
+=Welcome to the Pokemob Wiki by Thutmose
 ==List of Mobs
 [[pokemobList|List of Pokemobs]]
 ==List of Blocks
